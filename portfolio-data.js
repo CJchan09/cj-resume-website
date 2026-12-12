@@ -1,7 +1,143 @@
 // Selected website-preview works. Local source paths stay in the private QA manifest.
 window.CJ_VIDEO_PORTFOLIO = {
-  "version": "20261116",
+  "version": "20261209",
   "works": [
+    {
+      "title": {
+        "en": "The First Flame — brand story ad",
+        "cn": "The First Flame — 品牌故事广告"
+      },
+      "description": {
+        "en": "From a campfire 40,000 years ago to a lamp on the living-room table: a 47-second story ad about gathering around light again. The lamp shown is a stand-in design.",
+        "cn": "从四万年前的篝火，到客厅桌上的一盏灯：47 秒讲「重新围着光聚在一起」的故事广告。片中的灯是替身设计。"
+      },
+      "type": "story",
+      "language": {
+        "en": "English on-screen text",
+        "cn": "英文画面字"
+      },
+      "status": {
+        "en": "Brand story · stand-in lamp design",
+        "cn": "品牌故事 · 替身灯设计"
+      },
+      "id": "first-flame",
+      "variants": [
+        {
+          "id": "first-flame",
+          "label": {
+            "en": "Final cut",
+            "cn": "成片"
+          },
+          "src": "story-ad/media/first-flame.mp4",
+          "poster": "story-ad/photos/poster.webp",
+          "duration": 46.83,
+          "width": 720,
+          "height": 1280
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Scent of a lifetime — candle story",
+        "cn": "一生的味道 — 香薰蜡烛故事"
+      },
+      "description": {
+        "en": "A 30-second story ad for a scented candle: one flame, one familiar scent, and a couple's memories across a lifetime.",
+        "cn": "30 秒香薰蜡烛故事广告：一簇火光、一缕熟悉的味道，串起一对夫妻一生的回忆。"
+      },
+      "type": "story",
+      "language": {
+        "en": "English on-screen text",
+        "cn": "英文画面字"
+      },
+      "status": {
+        "en": "Concept sample · AI-generated",
+        "cn": "概念样片 · AI 生成"
+      },
+      "id": "candle-scent-of-a-lifetime",
+      "variants": [
+        {
+          "id": "candle-scent-of-a-lifetime",
+          "label": {
+            "en": "Final cut",
+            "cn": "成片"
+          },
+          "src": "media/candle-scent-of-a-lifetime.mp4",
+          "poster": "photos/video-candle-scent-of-a-lifetime.webp",
+          "duration": 30.04,
+          "width": 480,
+          "height": 854
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Built to last — hand-forged knives",
+        "cn": "耐用一生 — 手锻厨刀"
+      },
+      "description": {
+        "en": "A 15-second product film where the knife is the hero: blade detail, a clean cut through spring onion, and a line-up under one spotlight.",
+        "cn": "15 秒商品影片，刀就是主角：刀刃细节、利落切葱，最后一排刀在聚光灯下亮相。"
+      },
+      "type": "story",
+      "language": {
+        "en": "English on-screen text",
+        "cn": "英文画面字"
+      },
+      "status": {
+        "en": "Concept sample · AI-generated",
+        "cn": "概念样片 · AI 生成"
+      },
+      "id": "knife-built-to-last",
+      "variants": [
+        {
+          "id": "knife-built-to-last",
+          "label": {
+            "en": "Final cut",
+            "cn": "成片"
+          },
+          "src": "media/knife-built-to-last.mp4",
+          "poster": "photos/video-knife-built-to-last.webp",
+          "duration": 15.25,
+          "width": 480,
+          "height": 854
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Born of stone — ceramic lamp film",
+        "cn": "石头里生出的灯 — 陶瓷灯影片"
+      },
+      "description": {
+        "en": "A 35-second product film that follows a ceramic lamp from stone and clay to warm light, and back to the earth. Short lines of on-screen type carry the story.",
+        "cn": "35 秒商品影片：陶瓷灯从石头、泥土，到亮起的暖光，再回到大地。用几行画面字推进故事。"
+      },
+      "type": "story",
+      "language": {
+        "en": "English on-screen text",
+        "cn": "英文画面字"
+      },
+      "status": {
+        "en": "Concept sample · AI-generated",
+        "cn": "概念样片 · AI 生成"
+      },
+      "id": "lamp-born-of-stone",
+      "variants": [
+        {
+          "id": "lamp-born-of-stone",
+          "label": {
+            "en": "Final cut",
+            "cn": "成片"
+          },
+          "src": "media/lamp-born-of-stone.mp4",
+          "poster": "photos/video-lamp-born-of-stone.webp",
+          "duration": 35.34,
+          "width": 480,
+          "height": 854
+        }
+      ]
+    },
     {
       "title": {
         "en": "Before / after — product breaks out of the frame",
@@ -564,7 +700,7 @@ window.CJ_VIDEO_PORTFOLIO = {
           },
           "src": "media/honor-pixel-phone-rescue-en.mp4",
           "poster": "photos/video-honor-pixel-phone-rescue-en.webp",
-          "duration": 30.0,
+          "duration": 30,
           "width": 854,
           "height": 480
         },
@@ -576,7 +712,7 @@ window.CJ_VIDEO_PORTFOLIO = {
           },
           "src": "media/honor-pixel-phone-rescue-vertical.mp4",
           "poster": "photos/video-honor-phone-rescue-vertical.webp",
-          "duration": 30.0,
+          "duration": 30,
           "width": 480,
           "height": 854
         }
@@ -1089,6 +1225,25 @@ window.CJ_VIDEO_PORTFOLIO = {
       "workIds": [
         "frame-break-product",
         "frame-break-outfit"
+      ]
+    },
+    {
+      "id": "brand-story-ads",
+      "kind": "series",
+      "title": {
+        "en": "Brand Story Ads",
+        "cn": "品牌故事广告"
+      },
+      "description": {
+        "en": "Story-led ads for physical products — one idea, 15 to 47 seconds, built for Reels and TikTok.",
+        "cn": "用故事带出实物商品的短广告：一个概念，15 到 47 秒，适合 Reels 和 TikTok。"
+      },
+      "cover": "photos/video-lamp-born-of-stone.webp",
+      "workIds": [
+        "first-flame",
+        "candle-scent-of-a-lifetime",
+        "knife-built-to-last",
+        "lamp-born-of-stone"
       ]
     }
   ],
