@@ -1,7 +1,41 @@
 // Selected website-preview works. Local source paths stay in the private QA manifest.
 window.CJ_VIDEO_PORTFOLIO = {
-  "version": "20261209",
+  "version": "20261213",
   "works": [
+    {
+      "title": {
+        "en": "GREEN LIGHT — 90-second AI short film",
+        "cn": "GREEN LIGHT 绿灯 — 90 秒 AI 短片"
+      },
+      "description": {
+        "en": "A century after the flood, a drowned city still runs its old programs. An old brass Keeper guards a crossing stuck on red, until a small porcelain Courier arrives with one last letter.",
+        "cn": "大水过后一百年，沉城还在执行旧程序。黄铜守灯人守着一个卡在红灯的路口，直到瓷质小邮差带着最后一封信冲来。"
+      },
+      "type": "story",
+      "language": {
+        "en": "No dialogue · native sound",
+        "cn": "无对白 · 模型原生声音"
+      },
+      "status": {
+        "en": "Competition entry · Higgsfield RUN:TIME Hackathon",
+        "cn": "参赛作品 · Higgsfield RUN:TIME 黑客松"
+      },
+      "id": "green-light",
+      "variants": [
+        {
+          "id": "green-light",
+          "label": {
+            "en": "Final cut",
+            "cn": "成片"
+          },
+          "src": "media/green-light.mp4",
+          "poster": "photos/video-green-light.webp",
+          "duration": 89.92,
+          "width": 1280,
+          "height": 548
+        }
+      ]
+    },
     {
       "title": {
         "en": "The First Flame — brand story ad",
@@ -1244,6 +1278,22 @@ window.CJ_VIDEO_PORTFOLIO = {
         "candle-scent-of-a-lifetime",
         "knife-built-to-last",
         "lamp-born-of-stone"
+      ]
+    },
+    {
+      "id": "ai-short-films",
+      "kind": "series",
+      "title": {
+        "en": "AI Short Films",
+        "cn": "AI 短片"
+      },
+      "description": {
+        "en": "Story films made with AI video, directed and edited by CJ Chan.",
+        "cn": "用 AI 生成画面、由 CJ Chan 导演与剪辑的剧情短片。"
+      },
+      "cover": "photos/video-green-light.webp",
+      "workIds": [
+        "green-light"
       ]
     }
   ],
