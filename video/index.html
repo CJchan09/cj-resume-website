@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Monthly short-form video editing for small companies | CJ Chan</title>
+<meta name="description" content="Send your footage and get captioned clips for Reels, TikTok and Shorts every month. UGC-style product videos too. For small companies and one-person businesses.">
+<link rel="canonical" href="https://cj-chan.work/video/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://cj-chan.work/video/">
+<meta property="og:title" content="Monthly short-form video editing for small companies">
+<meta property="og:description" content="You film it. I turn it into captioned clips for Reels, TikTok and Shorts, every month.">
+<meta property="og:image" content="https://cj-chan.work/video/img/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0d1713">
+<link rel="icon" href="img/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..125,400..850&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="nav" id="nav">
+  <a class="brand" href="../index.html" aria-label="CJ Chan, home page"><img src="img/logo.png" alt="" width="34" height="34"><span>CJ Chan</span></a>
+  <button class="menu-btn" aria-expanded="false" aria-controls="menu">Menu</button>
+  <nav id="menu" aria-label="Main">
+    <a href="#work">Work</a>
+    <a href="#plans">Pricing</a>
+    <a href="#about">About</a>
+    <a class="btn btn-sm" href="#contact">Send a message</a>
+  </nav>
+</header>
+
+<main id="main">
+
+<!-- HERO: the clip that is playing lights the whole screen -->
+<section class="hero" id="top">
+  <canvas class="ambient" width="48" height="27" aria-hidden="true"></canvas>
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <h1 class="cap" data-caption>You film it. I turn it into short videos every month.</h1>
+      <p>For small companies and one-person businesses. You get captioned vertical clips, ready to post on Reels, TikTok and Shorts. No footage? I can make UGC-style product videos from your product photos.</p>
+      <div class="actions">
+        <a class="btn" href="#plans">See how pricing works</a>
+        <a class="btn btn-line" href="#work">Watch the work</a>
+      </div>
+      <p class="start">New here? <a href="#trial">Start with one video</a></p>
+    </div>
+    <div class="deck" id="deck" role="group" aria-label="Sample clips. Pick one to play it."></div>
+  </div>
+</section>
+
+<!-- BEFORE / AFTER -->
+<section class="light compare" id="before-after">
+  <div class="wrap compare-grid">
+    <div class="compare-copy">
+      <h2>One raw clip, before and after the edit</h2>
+      <p>Drag across the video. The left side is plain stock footage. The right side is my edit: big type behind the person, cut-out outlines, and one shot that breaks out of the frame.</p>
+      <div class="seg" role="group" aria-label="Choose a sample">
+        <button aria-pressed="true" data-cmp="jar">Skincare jar</button>
+        <button aria-pressed="false" data-cmp="outfit">Outfit</button>
+      </div>
+    </div>
+    <div class="slider" id="slider">
+      <canvas width="1040" height="924" aria-hidden="true"></canvas>
+      <span class="tag tag-l">Raw</span><span class="tag tag-r">Edited</span>
+      <div class="handle" aria-hidden="true"><i></i></div>
+      <input type="range" min="0" max="100" value="50" aria-label="Move between the raw clip and the edited clip">
+    </div>
+  </div>
+</section>
+
+<!-- WORK -->
+<section class="light work" id="work">
+  <div class="wrap">
+    <div class="work-head">
+      <h2>Clips and product videos I have made</h2>
+      <div class="seg" role="group" aria-label="Filter the work">
+        <button aria-pressed="true" data-f="all">All</button>
+        <button aria-pressed="false" data-f="edit">Edited clips</button>
+        <button aria-pressed="false" data-f="ugc">Product and UGC</button>
+      </div>
+    </div>
+    <div class="grid" id="grid"></div>
+    <button class="btn btn-dark more" id="more">Show all videos</button>
+    <p class="note">These are my own videos and portfolio samples. The product videos use AI-generated footage. The two re-edits start from stock footage. The presenter in the talking clips and in the recording below is an AI version of me.</p>
+  </div>
+</section>
+
+<!-- SCROLL SCENE: one recording becomes four clips -->
+<section class="cutroom" id="how" aria-label="How one recording becomes four clips">
+  <div class="pin">
+    <div class="wrap pin-in">
+      <div class="cut-head">
+        <h2>One recording becomes a week of posts</h2>
+        <ol class="steps">
+          <li>You send one long recording.</li>
+          <li>I mark the moments worth posting.</li>
+          <li>You get vertical clips with captions.</li>
+        </ol>
+      </div>
+      <div class="stage" id="stage">
+        <div class="rec"><video muted loop playsinline preload="none" poster="media/poster/recording.jpg" data-src="media/recording.mp4"></video></div>
+        <div class="cuts" id="cuts"></div>
+      </div>
+      <div class="timeline" id="timeline" aria-hidden="true"><div class="wave"></div><div class="head"><b>0:00</b></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- PROCESS -->
+<section class="light process" id="process">
+  <div class="wrap">
+    <h2>How a month works</h2>
+    <ol>
+      <li><b>Tell me about your business</b><p>What you sell, who buys it, and one or two videos you like. A short email is enough.</p></li>
+      <li><b>Pick a caption style</b><p>I send one still image with your captions on it. Editing starts after you approve it.</p></li>
+      <li><b>Send your footage</b><p>Share a Google Drive or Dropbox link. Phone recordings are fine.</p></li>
+      <li><b>Check, then post</b><p>Two rounds of small changes are included. You get finished files, ready to upload.</p></li>
+    </ol>
+  </div>
+</section>
+
+<!-- PLANS -->
+<section class="plans" id="plans">
+  <div class="wrap plans-grid">
+    <div class="plan-side">
+      <h2>Priced per video</h2>
+      <p class="lede">There is no fixed package. Each video is up to 45 seconds, and the price depends on the editing level, the length and any AI scenes. You get the price before I start.</p>
+      <div class="presets" role="radiogroup" aria-label="Editing level">
+        <label><input type="radio" name="level" value="clean cut with captions" checked><span><b>Clean cut with captions</b><small>Mistakes and pauses removed, key words made big</small></span><em>1 day</em></label>
+        <label><input type="radio" name="level" value="more motion"><span><b>More motion</b><small>Animated text, icons and sound effects added</small></span><em>1 to 3 days</em></label>
+        <label><input type="radio" name="level" value="AI B-roll"><span><b>AI B-roll</b><small>Scenes made with AI to show what you say</small></span><em>3 to 7 days</em></label>
+      </div>
+      <div class="ranges">
+        <label for="r-edit">Edited clips a month <output id="o-edit">8</output></label>
+        <input id="r-edit" type="range" min="0" max="24" step="1" value="8">
+        <label for="r-ugc">UGC and product videos a month <output id="o-ugc">0</output></label>
+        <input id="r-ugc" type="range" min="0" max="8" step="1" value="0">
+      </div>
+    </div>
+    <div class="cal-side">
+      <div class="cal-days" aria-hidden="true"><span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span><span>Sat</span><span>Sun</span></div>
+      <div class="cal" id="cal" aria-hidden="true"></div>
+      <div class="cal-foot">
+        <p id="summary" aria-live="polite"></p>
+        <a class="btn" id="ask" href="#contact">Ask for a price</a>
+      </div>
+      <p class="price-note">Delivery times are per video, counted from the day I have your footage. The calendar is an example of how your month could look.</p>
+    </div>
+    <div class="trial" id="trial">
+      <div><h3>Not sure yet?</h3><p>Start with one video from footage you already have. Tell me the length and the level, and I will reply with a price.</p></div>
+      <a class="btn btn-line" id="ask-trial" href="#contact">Ask about one video</a>
+    </div>
+  </div>
+</section>
+
+<!-- REVIEW over background video -->
+<section class="review">
+  <video muted loop playsinline preload="none" poster="media/poster/haven.jpg" data-src="media/bg-haven.mp4" aria-hidden="true" tabindex="-1"></video>
+  <div class="wrap">
+    <blockquote>
+      <p>“We really loved your creative vision and storytelling. You did a great job capturing the product, and your submission came very close to what we had envisioned.”</p>
+      <footer><b>Waise</b> Director of E-commerce, Rug Branch</footer>
+    </blockquote>
+    <button class="btn btn-line" data-open="haven">Watch the rug video</button>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="light about" id="about">
+  <div class="wrap about-grid">
+    <img src="img/cj.jpg" alt="CJ Chan standing in a studio, wearing glasses and a dark red shirt" width="750" height="921" loading="lazy">
+    <div>
+      <h2>You work with me, CJ, from Malaysia</h2>
+      <p>I worked as an interior designer for ten years before I moved into video, so I look at framing, light and layout first. I have cut more than 90 short clips from English podcasts and interviews for my own channel. I run this on my own, so the person you write to is the person who edits your videos.</p>
+      <div class="faq">
+        <details open><summary>Do we need calls?</summary><p>No. The brief, your feedback and the delivery all happen by email or WhatsApp, so time zones are not a problem.</p></details>
+        <details><summary>How long does it take?</summary><p>A simple video takes one day once I have your footage. More motion takes one to three days, and AI scenes take three to seven. If you order several videos, we agree the dates first.</p></details>
+        <details><summary>What do I get?</summary><p>Finished vertical videos with captions, ready to upload. Project files are not included.</p></details>
+        <details><summary>Do you use AI?</summary><p>Yes, to work faster and to create footage for UGC and product videos. I check every clip before it reaches you.</p></details>
+        <details><summary>Are the people in UGC videos real?</summary><p>They are AI-generated presenters, shown with your product based on your photos. If you prefer real people, send me their footage and I will edit it.</p></details>
+        <details><summary>I run an agency. Can you work under our brand?</summary><p>Yes. I can follow your style guide and deliver files without my name on them. I will not show the work publicly unless you agree in writing.</p></details>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+  <div class="wrap contact-grid">
+    <div>
+      <h2 class="cap" data-caption>Tell me what you want to post next month.</h2>
+      <p>I reply by email within one business day.</p>
+      <p class="direct"><a href="https://wa.me/60143886862" target="_blank" rel="noopener">WhatsApp</a><a href="mailto:cj@cj-chan.work">cj@cj-chan.work</a></p>
+    </div>
+    <!-- Sends only when the page runs on cj-chan.work (see app.js). In this preview nothing is sent. -->
+    <form id="form" novalidate>
+      <div class="two">
+        <label>Name<input name="name" autocomplete="name" maxlength="80" required></label>
+        <label>Email<input name="email" type="email" autocomplete="email" maxlength="120" required></label>
+      </div>
+      <label>Your company or channel<input name="company" autocomplete="organization" maxlength="120"></label>
+      <label>Message<textarea name="message" rows="5" maxlength="2800" required></textarea></label>
+      <label class="hp" aria-hidden="true">Website<input name="website" tabindex="-1" autocomplete="off"></label>
+      <button class="btn" type="submit">Send message</button>
+      <p class="status" role="status"></p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <span>© 2026 CJ Chan, Seremban, Malaysia</span>
+    <nav aria-label="More">
+      <a href="https://cj-chan.work/">Home</a>
+      <a href="https://cj-chan.work/reviews.html">Reviews</a>
+      <a href="https://cj-chan.work/ai-video.html">AI film work</a>
+      <a href="https://cj-chan.work/interior-design.html">Interior design</a>
+    </nav>
+  </div>
+</footer>
+
+<dialog id="player" aria-label="Video player">
+  <button class="close" aria-label="Close video">Close</button>
+  <video controls playsinline></video>
+  <p class="pt"></p>
+  <p class="pn"></p>
+</dialog>
+<script src="app.js"></script>
+</body>
+</html>
