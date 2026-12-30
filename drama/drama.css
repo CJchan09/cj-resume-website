@@ -1,0 +1,62 @@
+/* cj-chan.work/drama/ : picture-frame gallery and story pages */
+body.drama { --ink: #16221c; --deep: #12271f; --paper: #fdf9f1; --rule: #d9d1c1; --red: #a63d37; --muted: #66706a; }
+body.drama main { padding-top: 110px; }
+body.drama h1, body.drama h2, body.drama h3, .drama-cta h2 { font-family: "DM Serif Display", "Noto Serif SC", serif; font-weight: 400; color: var(--ink); line-height: 1.15; margin: 0; }
+.drama-head { margin-bottom: 40px; }
+.drama-head h1 { font-size: clamp(38px, 6vw, 64px); }
+.drama-head h1 em { font-style: normal; font-size: .5em; color: var(--muted); margin-left: .4em; white-space: nowrap; }
+.drama-head p { margin: 14px 0 0; max-width: 640px; color: var(--muted); font-size: 18px; }
+.jump { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 22px; }
+.jump a { border: 1px solid var(--ink); border-radius: 99px; padding: 8px 18px; font-weight: 600; font-size: 14px; color: var(--ink); text-decoration: none; }
+.jump a:hover { background: var(--deep); color: var(--paper); }
+
+/* picture frame */
+.mat { display: block; background: var(--paper); padding: 12px; border: 6px solid var(--deep); box-shadow: inset 0 0 0 1px var(--rule), 0 18px 34px -22px rgba(18, 39, 31, .65); }
+.mat img { display: block; width: 100%; height: auto; }
+
+.frames { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); gap: 48px 34px; }
+.frame { display: flex; flex-direction: column; text-decoration: none; color: var(--ink); }
+.frame .mat { padding: 18px; border-width: 10px; transition: transform .25s ease; }
+.frame .mat img { aspect-ratio: 16 / 9; object-fit: cover; }
+.frame:hover .mat, .frame:focus-visible .mat { transform: translateY(-6px); }
+.plate { margin-top: 22px; display: flex; flex-wrap: wrap; align-items: baseline; gap: 10px; }
+.plate strong { font: 400 30px/1.2 "DM Serif Display", serif; }
+.plate em { font-style: normal; color: var(--muted); }
+.frame .kicker { color: var(--red); font-size: 13px; font-weight: 700; margin-top: 4px; }
+.frame .line { margin-top: 8px; color: var(--muted); }
+.frame .go { margin-top: 14px; font-weight: 700; }
+
+.screen { aspect-ratio: 16 / 9; background: #000; border: 10px solid var(--deep); }
+.screen iframe { width: 100%; height: 100%; border: 0; display: block; }
+
+body.drama section { margin-top: 96px; scroll-margin-top: 100px; }
+body.drama section > h2 { font-size: clamp(30px, 4vw, 40px); margin-bottom: 34px; }
+.lead { max-width: 660px; color: var(--muted); margin: -20px 0 30px; }
+
+.beat { display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); gap: 34px; align-items: center; margin-bottom: 44px; }
+.beat:nth-of-type(even) .mat { order: 2; }
+.beat h3 { font-size: 24px; margin-bottom: 10px; }
+.beat p { margin: 0; font-size: 17px; line-height: 1.75; }
+
+.boards, .design { display: grid; gap: 24px; align-items: start; }
+.boards { grid-template-columns: repeat(auto-fill, minmax(min(100%, 420px), 1fr)); }
+.design { grid-template-columns: repeat(auto-fill, minmax(min(100%, 320px), 1fr)); }
+.design figure { margin: 0; }
+.design figcaption { margin-top: 10px; font-weight: 600; font-size: 14px; }
+
+.steps { list-style: none; padding: 0; margin: 50px 0 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: 30px; }
+.steps li { border-top: 2px solid var(--deep); padding-top: 16px; }
+.steps h3 { font-size: 22px; margin-bottom: 8px; }
+.steps p { margin: 0; color: var(--muted); }
+.credits { margin-top: 44px; font-size: 14px; color: var(--muted); max-width: 760px; }
+
+.drama-cta { margin-top: 110px; padding-top: 40px; padding-bottom: 70px; border-top: 1px solid var(--rule); }
+.drama-cta h2 { font-size: clamp(28px, 4vw, 38px); margin-bottom: 22px; }
+
+@media (max-width: 760px) {
+  .beat { grid-template-columns: 1fr; gap: 16px; }
+  .beat:nth-of-type(even) .mat { order: 0; }
+  .mat { padding: 8px; border-width: 5px; }
+  .screen { border-width: 5px; }
+}
+@media (prefers-reduced-motion: reduce) { .frame .mat { transition: none; } .frame:hover .mat { transform: none; } }
