@@ -60,3 +60,10 @@ body.drama section > h2 { font-size: clamp(30px, 4vw, 40px); margin-bottom: 34px
   .screen { border-width: 5px; }
 }
 @media (prefers-reduced-motion: reduce) { .frame .mat { transition: none; } .frame:hover .mat { transform: none; } }
+
+/* Vertical (9:16) stories */
+.screen.tall { aspect-ratio: 9 / 16; width: min(100%, 420px); margin-inline: auto; }
+.beat.tall { grid-template-columns: minmax(0, 300px) minmax(0, 1fr); max-width: 860px; margin-inline: auto; }
+.beat.tall:nth-of-type(even) { grid-template-columns: minmax(0, 1fr) minmax(0, 300px); }
+.boards > .mat:only-child { grid-column: 1 / -1; justify-self: center; width: min(100%, 780px); }
+@media (max-width: 760px) { .beat.tall, .beat.tall:nth-of-type(even) { grid-template-columns: 1fr; max-width: 320px; } }
